@@ -1,0 +1,6 @@
+-- ================================================================
+-- Hoog Dress — Seed Data
+-- Ce fichier est volontairement vide.
+-- Les données réelles seront ajoutées par les vrais partenaires
+-- via l'interface d'administration.
+-- ================================================================
